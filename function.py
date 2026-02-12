@@ -1,0 +1,5 @@
+print("FRUITS")
+print("[A] APPLE     50.00/KG")
+print("[B] GRAPES     200.00/KG")
+print("[C] ORANGE     350.00/KG")
+print("[D] MANGO     450.00/KG")
